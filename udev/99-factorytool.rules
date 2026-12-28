@@ -1,0 +1,2 @@
+# Rockchip Rockusb devices (Maskrom / Loader) for FactoryTool
+SUBSYSTEM=="usb", ATTR{idVendor}=="2207", MODE="0666"

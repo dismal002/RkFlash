@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="firmware.svg">vectors/139.svg</file>
+        <file alias="demo.svg">vectors/140.svg</file>
+        <file alias="play.svg">vectors/141.svg</file>
+        <file alias="pause.svg">vectors/142.svg</file>
+        <file alias="exit.svg">vectors/143.svg</file>
+        <file alias="language.svg">vectors/144.svg</file>
+        <file alias="led_green.svg">vectors/button_green.svg</file>
+        <file alias="led_red.svg">vectors/button_red.svg</file>
+    </qresource>
+</RCC>
